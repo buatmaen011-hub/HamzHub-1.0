@@ -1,0 +1,15 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "HamzHub v1.0",
+   LoadingTitle = "HamzHub | Fish It",
+   LoadingSubtitle = "by Hamz",
+   ConfigurationSaving = {
+      Enabled = true,
+      FolderName = "HamzHubFishIt",
+      FileName = "HamzConfig"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "noinv", 
+      RememberJoins =
